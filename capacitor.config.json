@@ -1,0 +1,6 @@
+{
+  "appId": "com.speakeasy.coach",
+  "appName": "Speak Easy",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
